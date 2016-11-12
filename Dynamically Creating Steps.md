@@ -1,6 +1,6 @@
 # Dynamically Creating Steps
 
-Current Status: **Yes**
+Current Status: **Supported**
 
 ## What is it?
 
