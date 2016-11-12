@@ -58,3 +58,9 @@ There are a few options here:
 3. Really fancy build-time stuff, to read the template and provide the data to the `step-manager` as a data structure without the user having to do this manually.
 
 I'm not sure any of these things will ever happen, but I'm going to try to figure it out because I think this feature is really important.
+
+## More Information
+
+There is a Github Issue tracking progress on this feature [here][github-issue].
+
+[github-issue]: https://github.com/alexlafroscia/ember-steps/issues/8
