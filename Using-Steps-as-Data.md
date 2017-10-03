@@ -20,7 +20,7 @@ There are cases where you might want to treat your steps as data that you can th
     <h1>Step Three</h1>
   {{/w.step}}
 
-  <button {[action w.transition-to-next}}>
+  <button {{action w.transition-to-next}}>
     Next
   </button>
 
